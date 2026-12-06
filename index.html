@@ -135,6 +135,90 @@
   grid-template-columns: repeat(2, 1fr);
   gap: 30px;
 }
+.inschrijf-form {
+  max-width: 700px;
+  margin: 0 auto;
+  background: var(--light);
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group {
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.inschrijf-form input,
+.inschrijf-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.inschrijf-form input:focus,
+.inschrijf-form select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.btn-submit {
+  width: 100%;
+  background: var(--primary);
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-submit:hover {
+  background: var(--primary-light);
+}
+
+.form-success, .form-error {
+  display: none;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.form-success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.form-error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+  .inschrijf-form {
+    padding: 25px;
+}
 </style>
 </head>
 <body>
@@ -281,7 +365,66 @@
     <span>— Youssef, 29 jaar</span>
   </div>
 </section>
+<!-- INSCHRIJVEN -->
+<section id="inschrijven" class="section">
+  <div class="container">
+    <h2 class="section-title">Inschrijven</h2>
+    <p class="section-subtitle">Meld je direct aan voor een opleiding of bijscholingsmodule</p>
 
+    <form id="inschrijfForm" class="inschrijf-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="voornaam">Voornaam *</label>
+          <input type="text" id="voornaam" name="voornaam" required>
+        </div>
+        <div class="form-group">
+          <label for="achternaam">Achternaam *</label>
+          <input type="text" id="achternaam" name="achternaam" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">E-mailadres *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="praktijknaam">Praktijknaam *</label>
+          <input type="text" id="praktijknaam" name="praktijknaam" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="opleiding">Keuze opleiding/module *</label>
+        <select id="opleiding" name="opleiding" required>
+          <option value="">-- Maak een keuze --</option>
+          <optgroup label="🎓 Volledige opleidingen">
+            <option value="Tandartsassistent (A-opleiding)">Tandartsassistent (A-opleiding) — ±12 maanden</option>
+            <option value="Preventieassistent (B-opleiding)">Preventieassistent (B-opleiding) — ±6 maanden</option>
+            <option value="Paro-preventieassistent (C-opleiding)">Paro-preventieassistent (C-opleiding) — ±9 maanden</option>
+          </optgroup>
+          <optgroup label="📚 Bijscholingsmodules">
+            <option value="Hygiëne & Sterilisatie">Hygiëne & Sterilisatie — 2 dagen</option>
+            <option value="Radiologie Assisteren">Radiologie Assisteren — 1 dag</option>
+            <option value="Preventieve Mondzorg">Preventieve Mondzorg — 1 dag</option>
+            <option value="Praktijkvoering & Wetgeving">Praktijkvoering & Wetgeving — 1 dag</option>
+            <option value="Instrumentenkennis">Instrumentenkennis — 1 dag</option>
+            <option value="Communicatie & Patiëntbegeleiding">Communicatie & Patiëntbegeleiding — 1 dag</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-submit">Inschrijven</button>
+
+      <div id="inschrijfSuccess" class="form-success">
+        ✅ Bedankt voor je inschrijving! Je ontvangt zo een bevestiging per e-mail.
+      </div>
+      <div id="inschrijfError" class="form-error">
+        ❌ Er ging iets mis. Controleer je gegevens en probeer het opnieuw.
+      </div>
+    </form>
+  </div>
+</section>
 <!-- CONTACT -->
 <section id="contact">
   <h2>📩 Neem contact op</h2>
@@ -301,6 +444,53 @@
   <p>📍 Nederland | 📧 info@mondmeester.nl | ☎️ 06-12345678</p>
   <p>&copy; 2024 Mondmeester. Alle rechten voorbehouden.</p>
 </footer>
+<!-- EmailJS library -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 
+<script>
+  (function () {
+    emailjs.init("JOUW_PUBLIC_KEY"); // ← vervangen, zie Stap 4
+  })();
+
+  document.getElementById("inschrijfForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const voornaam = document.getElementById("voornaam").value;
+    const achternaam = document.getElementById("achternaam").value;
+    const email = document.getElementById("email").value;
+    const praktijknaam = document.getElementById("praktijknaam").value;
+    const opleiding = document.getElementById("opleiding").value;
+
+    const successMsg = document.getElementById("inschrijfSuccess");
+    const errorMsg = document.getElementById("inschrijfError");
+    successMsg.style.display = "none";
+    errorMsg.style.display = "none";
+
+    // E-mail 1: naar Mondmeester (plschram59@gmail.com)
+    emailjs.send("JOUW_SERVICE_ID", "TEMPLATE_ADMIN_ID", {
+      voornaam: voornaam,
+      achternaam: achternaam,
+      email: email,
+      praktijknaam: praktijknaam,
+      opleiding: opleiding
+    })
+    .then(function () {
+      // E-mail 2: bevestiging naar de deelnemer
+      return emailjs.send("JOUW_SERVICE_ID", "TEMPLATE_CONFIRM_ID", {
+        to_email: email,
+        voornaam: voornaam,
+        opleiding: opleiding
+      });
+    })
+    .then(function () {
+      successMsg.style.display = "block";
+      document.getElementById("inschrijfForm").reset();
+    })
+    .catch(function (error) {
+      console.error("EmailJS fout:", error);
+      errorMsg.style.display = "block";
+    });
+  });
+</script>
 </body>
 </html>
