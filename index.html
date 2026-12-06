@@ -35,8 +35,19 @@
     background:linear-gradient(135deg,var(--dark),var(--primary));
     color:white;
     text-align:center;
-    padding:80px 20px 100px;
-  }
+    padding:70px 20px 70px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 25px;
+}
   .hero img{height:110px;margin-bottom:20px;filter:brightness(0) invert(1);}
   .hero h1{font-size:2.8em;margin-bottom:10px;}
   .hero p{font-size:1.3em;margin-bottom:30px;opacity:0.9;}
@@ -50,29 +61,6 @@
     cursor:pointer;
     text-decoration:none;
     display:inline-block;
-  }
-.hero-logo-wrapper {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 25px;
-}
-
-.hero-logo-svg {
-  width: 110px;
-  height: 110px;
-  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.15));
-  animation: fadeInDown 0.8s ease-out;
-}
-
-@keyframes fadeInDown {
-  from {
-    opacity: 0;
-    transform: translateY(-20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
 }
   .btn:hover{opacity:0.9;}
 
@@ -166,24 +154,7 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-logo-wrapper">
-  <svg class="hero-logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-    <!-- Tand -->
-    <path d="M100 60
-             C 80 60, 65 75, 65 100
-             C 65 130, 75 160, 85 160
-             C 92 160, 90 130, 100 130
-             C 110 130, 108 160, 115 160
-             C 125 160, 135 130, 135 100
-             C 135 75, 120 60, 100 60 Z"
-          fill="#ffffff"/>
-    <!-- Graduation cap bovenop -->
-    <polygon points="100,20 160,45 100,70 40,45" fill="#ffffff"/>
-    <rect x="95" y="68" width="10" height="20" fill="#ffffff"/>
-    <circle cx="100" cy="90" r="4" fill="#ffffff"/>
-  </svg>
-</div>
-  <h1>Word een erkende Mondzorgassistent</h1>
+    <h1>Word een erkende Mondzorgassistent</h1>
   <p>Mondmeester leidt je op volgens de officiële eisen van het Register Mondzorgassistenten</p>
   <a href="#opleidingen" class="btn">Bekijk de opleidingen</a>
 </section>
