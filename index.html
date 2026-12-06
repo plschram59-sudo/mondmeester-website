@@ -86,6 +86,26 @@
     header{flex-direction:column;gap:12px;}
     .hero h1{font-size:2em;}
   }
+.duur-badge {
+  display: inline-block;
+  background: var(--secondary);
+  color: var(--dark);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+
+.niveau-tag {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--primary-light);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
 </style>
 </head>
 <body>
@@ -122,34 +142,128 @@
 </section>
 
 <!-- OPLEIDINGEN -->
-<section id="opleidingen">
-  <h2>🎓 Onze Opleidingsmodules</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>🧼 Hygiëne & Sterilisatie</h3>
-      <p>Infectiepreventie, steriliseren van instrumenten en werken volgens de richtlijnen.</p>
-    </div>
-    <div class="card">
-      <h3>🩻 Radiologie Assisteren</h3>
-      <p>Veilig werken met röntgenapparatuur en stralingshygiëne.</p>
-    </div>
-    <div class="card">
-      <h3>🦷 Preventieve Mondzorg</h3>
-      <p>Voorlichting, poetsinstructies en preventieve behandelingen.</p>
-    </div>
-    <div class="card">
-      <h3>📋 Praktijkvoering & Wetgeving</h3>
-      <p>WGBO, BIG-registratie, privacywetgeving en dossiervoering.</p>
-    </div>
-    <div class="card">
-      <h3>🛠️ Instrumentenkennis</h3>
-      <p>Herkennen en correct gebruiken van tandheelkundige instrumenten.</p>
-    </div>
-    <div class="card">
-      <h3>💬 Communicatie & Patiëntbegeleiding</h3>
-      <p>Omgaan met angstige patiënten en effectieve gespreksvoering.</p>
-    </div>
-  </div>
+<section id="opleidingen" class="section">
+  <div class="container">
+    <h2 class="section-title">Onze Opleidingen</h2>
+    <p class="section-subtitle">
+      Van startersopleiding tot specialisatie — erkend door het Register Mondzorgassistenten
+    </p>
+
+    <div class="opleidingen-grid">
+.opleidingen-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+</p>
+      <!-- NIEUW: A-opleiding -->
+      <div class="opleiding-card">
+        <div class="icon">🦷</div>
+        <span class="niveau-tag">A-opleiding</span>
+        <h3>Tandartsassistent</h3>
+        <p>
+          De volledige basisopleiding voor startende tandartsassistenten. Je leert
+          alle fundamentele vaardigheden: assisteren bij behandelingen, infectiepreventie,
+          patiëntcommunicatie en praktijkvoering. Deze opleiding voldoet aan alle
+          instroomeisen van het Register Mondzorgassistenten.
+        </p>
+        <span class="duur-badge">⏱️ ±12 maanden</span>
+      </div>
+
+      <!-- NIEUW: B-opleiding -->
+      <div class="opleiding-card">
+        <div class="icon">🛡️</div>
+        <span class="niveau-tag">B-opleiding</span>
+        <h3>Preventieassistent</h3>
+        <p>
+          Vervolgopleiding op de A-opleiding, gericht op preventieve mondzorg.
+          Je leert zelfstandig preventieve behandelingen uitvoeren, zoals het geven
+          van mondhygiëne-instructies, fluoridebehandelingen en het signaleren
+          van vroege cariës en gingivitis.
+        </p>
+        <span class="duur-badge">⏱️ ±6 maanden</span>
+      </div>
+
+      <!-- NIEUW: C-opleiding -->
+      <div class="opleiding-card">
+        <div class="icon">🔬</div>
+        <span class="niveau-tag">C-opleiding</span>
+        <h3>Paro-preventieassistent</h3>
+        <p>
+          De meest specialistische opleiding, voortbouwend op de B-opleiding.
+          Focus op parodontologie: het zelfstandig uitvoeren van parodontale
+          screenings, onderhoudsbehandelingen en begeleiding van patiënten
+          met (risico op) parodontitis.
+        </p>
+        <span class="duur-badge">⏱️ ±9 maanden</span>
+      </div>
+
+      <!-- Bestaande module 1 -->
+      <div class="opleiding-card">
+        <div class="icon">🧼</div>
+        <h3>Hygiëne & Sterilisatie</h3>
+        <p>
+          Leer de juiste protocollen voor infectiepreventie, sterilisatie van
+          instrumenten en het waarborgen van een veilige behandelomgeving
+          conform de richtlijnen van het Register.
+        </p>
+        <span class="duur-badge">⏱️ 2 dagen</span>
+      </div>
+
+      <!-- Bestaande module 2 -->
+      <div class="opleiding-card">
+        <div class="icon">☢️</div>
+        <h3>Radiologie Assisteren</h3>
+        <p>
+          Basiskennis tandheelkundige radiologie: het maken van röntgenopnames,
+          stralingsveiligheid en het assisteren bij diagnostische beeldvorming.
+        </p>
+        <span class="duur-badge">⏱️ 1 dag</span>
+      </div>
+
+      <!-- Bestaande module 3 -->
+      <div class="opleiding-card">
+        <div class="icon">🪥</div>
+        <h3>Preventieve Mondzorg</h3>
+        <p>
+          Praktische vaardigheden rondom preventie: voorlichting geven,
+          risicopatiënten herkennen en basisadviezen voor mondverzorging.
+        </p>
+        <span class="duur-badge">⏱️ 1 dag</span>
+      </div>
+
+      <!-- Bestaande module 4 -->
+      <div class="opleiding-card">
+        <div class="icon">📋</div>
+        <h3>Praktijkvoering & Wetgeving</h3>
+        <p>
+          Wet- en regelgeving binnen de mondzorg, praktijkorganisatie,
+          privacywetgeving (AVG) en kwaliteitsnormen.
+        </p>
+        <span class="duur-badge">⏱️ 1 dag</span>
+      </div>
+
+      <!-- Bestaande module 5 -->
+      <div class="opleiding-card">
+        <div class="icon">🔧</div>
+        <h3>Instrumentenkennis</h3>
+        <p>
+          Herkennen, correct gebruiken en onderhouden van tandheelkundige
+          instrumenten en apparatuur.
+        </p>
+        <span class="duur-badge">⏱️ 1 dag</span>
+      </div>
+
+      <!-- Bestaande module 6 -->
+      <div class="opleiding-card">
+        <div class="icon">💬</div>
+        <h3>Communicatie & Patiëntbegeleiding</h3>
+        <p>
+          Effectieve en empathische communicatie met patiënten, omgaan met
+          angstige patiënten en het begeleiden van kinderen.
+        </p>
+        <span class="duur-badge">⏱️ 1 dag</span>
+      </div>
 </section>
 
 <!-- REGISTEREISEN -->
