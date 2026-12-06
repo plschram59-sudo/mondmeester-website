@@ -146,16 +146,20 @@
   <div class="container">
     <h2 class="section-title">Onze Opleidingen</h2>
     <p class="section-subtitle">
-      Van startersopleiding tot specialisatie — erkend door het Register Mondzorgassistenten
+      Van startersopleiding tot specialisatie — Classificatie dossier Register Mondzorgassistenten
     </p>
     <div class="opleidingen-grid">
-
+.opleidingen-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
 </p>
       <!-- NIEUW: A-opleiding -->
       <div class="opleiding-card">
         <div class="icon">🦷</div>
         <span class="niveau-tag">A-opleiding</span>
-        <h3>Tandartsassistent</h3>
+        <h3>Tandartsassistent (A)</h3>
         <p>
           De volledige basisopleiding voor startende tandartsassistenten. Je leert
           alle fundamentele vaardigheden: assisteren bij behandelingen, infectiepreventie,
@@ -169,7 +173,7 @@
       <div class="opleiding-card">
         <div class="icon">🛡️</div>
         <span class="niveau-tag">B-opleiding</span>
-        <h3>Preventieassistent</h3>
+        <h3>Preventieassistent (B)</h3>
         <p>
           Vervolgopleiding op de A-opleiding, gericht op preventieve mondzorg.
           Je leert zelfstandig preventieve behandelingen uitvoeren, zoals het geven
@@ -183,7 +187,7 @@
       <div class="opleiding-card">
         <div class="icon">🔬</div>
         <span class="niveau-tag">C-opleiding</span>
-        <h3>Paro-preventieassistent</h3>
+        <h3>Paro-preventieassistent (C)</h3>
         <p>
           De meest specialistische opleiding, voortbouwend op de B-opleiding.
           Focus op parodontologie: het zelfstandig uitvoeren van parodontale
