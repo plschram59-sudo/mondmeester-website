@@ -51,6 +51,29 @@
     text-decoration:none;
     display:inline-block;
   }
+.hero-logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.hero-logo-svg {
+  width: 110px;
+  height: 110px;
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.15));
+  animation: fadeInDown 0.8s ease-out;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
   .btn:hover{opacity:0.9;}
 
   section{padding:70px 40px;max-width:1100px;margin:auto;}
@@ -99,6 +122,31 @@
   font-weight: 500;
   color: var(--primary-light);
 }
+.duur-badge {
+  display: inline-block;
+  background: var(--secondary);
+  color: var(--dark);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+
+.niveau-tag {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--primary-light);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
+.opleidingen-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
 </style>
 </head>
 <body>
@@ -118,7 +166,23 @@
 
 <!-- HERO -->
 <section class="hero">
-  <img src="logo.png" alt="Mondmeester logo wit">
+  <div class="hero-logo-wrapper">
+  <svg class="hero-logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- Tand -->
+    <path d="M100 60
+             C 80 60, 65 75, 65 100
+             C 65 130, 75 160, 85 160
+             C 92 160, 90 130, 100 130
+             C 110 130, 108 160, 115 160
+             C 125 160, 135 130, 135 100
+             C 135 75, 120 60, 100 60 Z"
+          fill="#ffffff"/>
+    <!-- Graduation cap bovenop -->
+    <polygon points="100,20 160,45 100,70 40,45" fill="#ffffff"/>
+    <rect x="95" y="68" width="10" height="20" fill="#ffffff"/>
+    <circle cx="100" cy="90" r="4" fill="#ffffff"/>
+  </svg>
+</div>
   <h1>Word een erkende Mondzorgassistent</h1>
   <p>Mondmeester leidt je op volgens de officiële eisen van het Register Mondzorgassistenten</p>
   <a href="#opleidingen" class="btn">Bekijk de opleidingen</a>
@@ -144,7 +208,8 @@
       <!-- A-opleiding -->
       <div class="opleiding-card">
         <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
-        <h3>Tandartsassistent (A)<span class="duur-inline">(±12 maanden)</span></h3>
+        <span class="niveau-tag">A-opleiding · Basis</span>
+        <h3>Tandartsassistent <span class="duur-inline">(±12 maanden)</span></h3>
         <p>De complete basisopleiding tot tandartsassistent. Je leert assisteren bij behandelingen, infectiepreventie, patiëntcommunicatie en praktijkvoering.</p>
       </div>
 
@@ -204,9 +269,6 @@
         <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
         <h3>Communicatie & Patiëntbegeleiding <span class="duur-inline">(1 dag)</span></h3>
         <p>Verbeter je gesprekstechnieken en leer patiënten op hun gemak te stellen.</p>
-      </div>
-
-    </div>
   </div>
 </section>
 <!-- REGISTEREISEN -->
