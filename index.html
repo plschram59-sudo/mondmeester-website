@@ -86,17 +86,19 @@
     header{flex-direction:column;gap:12px;}
     .hero h1{font-size:2em;}
   }
-.duur-badge {
-  display: inline-block;
-  background: var(--secondary);
-  color: var(--dark);
-  font-size: 0.85rem;
-  font-weight: 600;
-  padding: 4px 12px;
-  border-radius: 20px;
-  margin-top: 10px;
+.opleiding-icon-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  display: block;
 }
 
+.duur-inline {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--primary-light);
+}
 .niveau-tag {
   display: block;
   font-size: 0.8rem;
@@ -142,121 +144,81 @@
 </section>
 
 <!-- OPLEIDINGEN -->
-<section id="opleidingen" class="section">
+<section id="opleidingen" class="opleidingen">
   <div class="container">
-    <h2 class="section-title">Onze Opleidingen</h2>
-    <p class="section-subtitle">
-      Van startersopleiding tot specialisatie — Classificatie dossier Register Mondzorgassistenten
-    </p>
+    <h2>Onze Opleidingen & Bijscholingen</h2>
+    <p class="section-intro">Van volledige vakopleiding tot losse bijscholingsmodule — wij bieden erkende trajecten die voldoen aan de eisen van het Register Mondzorgassistenten.</p>
     <div class="opleidingen-grid">
-</p>
-      <!-- NIEUW: A-opleiding -->
+
+      <!-- A-opleiding -->
       <div class="opleiding-card">
-        <div class="icon">🦷</div>
-        <h3>Tandartsassistent (A)</h3>
-        <p>
-          De volledige basisopleiding voor startende tandartsassistenten. Je leert
-          alle fundamentele vaardigheden: assisteren bij behandelingen, infectiepreventie,
-          patiëntcommunicatie en praktijkvoering. Deze opleiding voldoet aan alle
-          instroomeisen van het Register Mondzorgassistenten.
-        </p>
-        <span class="duur-badge">⏱️ ±12 maanden</span>
+        <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
+        <span class="niveau-tag">A-opleiding · Basis</span>
+        <h3>Tandartsassistent <span class="duur-inline">(±12 maanden)</span></h3>
+        <p>De complete basisopleiding tot tandartsassistent. Je leert assisteren bij behandelingen, infectiepreventie, patiëntcommunicatie en praktijkvoering.</p>
       </div>
 
-      <!-- NIEUW: B-opleiding -->
+      <!-- B-opleiding -->
       <div class="opleiding-card">
-        <div class="icon">🛡️</div>
-        <h3>Preventieassistent (B)</h3>
-        <p>
-          Vervolgopleiding op de A-opleiding, gericht op preventieve mondzorg.
-          Je leert zelfstandig preventieve behandelingen uitvoeren, zoals het geven
-          van mondhygiëne-instructies, fluoridebehandelingen en het signaleren
-          van vroege cariës en gingivitis.
-        </p>
-        <span class="duur-badge">⏱️ ±6 maanden</span>
+        <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
+        <span class="niveau-tag">B-opleiding · Vervolg op A</span>
+        <h3>Preventieassistent <span class="duur-inline">(±6 maanden)</span></h3>
+        <p>Specialiseer je in preventieve mondzorg: voorlichting, poetsinstructie en vroege signalering van mondproblemen.</p>
       </div>
 
-      <!-- NIEUW: C-opleiding -->
+      <!-- C-opleiding -->
       <div class="opleiding-card">
-        <div class="icon">🔬</div>
-                <h3>Paro-preventieassistent (C)</h3>
-        <p>
-          De meest specialistische opleiding, voortbouwend op de B-opleiding.
-          Focus op parodontologie: het zelfstandig uitvoeren van parodontale
-          screenings, onderhoudsbehandelingen en begeleiding van patiënten
-          met (risico op) parodontitis.
-        </p>
-        <span class="duur-badge">⏱️ ±9 maanden</span>
+        <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
+        <span class="niveau-tag">C-opleiding · Vervolg op B</span>
+        <h3>Paro-preventieassistent <span class="duur-inline">(±9 maanden)</span></h3>
+        <p>Verdiep je kennis op het gebied van parodontologie en leer zelfstandig paropatiënten te begeleiden en behandelen.</p>
       </div>
 
-      <!-- Bestaande module 1 -->
+      <!-- Module 1 -->
       <div class="opleiding-card">
-        <div class="icon">🧼</div>
-        <h3>Hygiëne & Sterilisatie</h3>
-        <p>
-          Leer de juiste protocollen voor infectiepreventie, sterilisatie van
-          instrumenten en het waarborgen van een veilige behandelomgeving
-          conform de richtlijnen van het Register.
-        </p>
-        <span class="duur-badge">⏱️ 2 dagen</span>
+        <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
+        <h3>Hygiëne & Sterilisatie <span class="duur-inline">(2 dagen)</span></h3>
+        <p>Leer de nieuwste protocollen voor infectiepreventie en sterilisatie conform de richtlijnen.</p>
       </div>
 
-      <!-- Bestaande module 2 -->
+      <!-- Module 2 -->
       <div class="opleiding-card">
-        <div class="icon">☢️</div>
-        <h3>Radiologie Assisteren</h3>
-        <p>
-          Basiskennis tandheelkundige radiologie: het maken van röntgenopnames,
-          stralingsveiligheid en het assisteren bij diagnostische beeldvorming.
-        </p>
-        <span class="duur-badge">⏱️ 1 dag</span>
+        <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
+        <h3>Radiologie Assisteren <span class="duur-inline">(1 dag)</span></h3>
+        <p>Basiskennis tandheelkundige radiologie: veilig werken met röntgenapparatuur.</p>
       </div>
 
-      <!-- Bestaande module 3 -->
+      <!-- Module 3 -->
       <div class="opleiding-card">
-        <div class="icon">🪥</div>
-        <h3>Preventieve Mondzorg</h3>
-        <p>
-          Praktische vaardigheden rondom preventie: voorlichting geven,
-          risicopatiënten herkennen en basisadviezen voor mondverzorging.
-        </p>
-        <span class="duur-badge">⏱️ 1 dag</span>
+        <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
+        <h3>Preventieve Mondzorg <span class="duur-inline">(1 dag)</span></h3>
+        <p>Praktische technieken voor voorlichting en preventie bij diverse patiëntgroepen.</p>
       </div>
 
-      <!-- Bestaande module 4 -->
+      <!-- Module 4 -->
       <div class="opleiding-card">
-        <div class="icon">📋</div>
-        <h3>Praktijkvoering & Wetgeving</h3>
-        <p>
-          Wet- en regelgeving binnen de mondzorg, praktijkorganisatie,
-          privacywetgeving (AVG) en kwaliteitsnormen.
-        </p>
-        <span class="duur-badge">⏱️ 1 dag</span>
+        <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
+        <h3>Praktijkvoering & Wetgeving <span class="duur-inline">(1 dag)</span></h3>
+        <p>Alles over actuele wet- en regelgeving en de organisatie van een tandartspraktijk.</p>
       </div>
 
-      <!-- Bestaande module 5 -->
+      <!-- Module 5 -->
       <div class="opleiding-card">
-        <div class="icon">🔧</div>
-        <h3>Instrumentenkennis</h3>
-        <p>
-          Herkennen, correct gebruiken en onderhouden van tandheelkundige
-          instrumenten en apparatuur.
-        </p>
-        <span class="duur-badge">⏱️ 1 dag</span>
+        <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
+        <h3>Instrumentenkennis <span class="duur-inline">(1 dag)</span></h3>
+        <p>Herken en gebruik alle veelvoorkomende tandheelkundige instrumenten correct.</p>
       </div>
 
-      <!-- Bestaande module 6 -->
+      <!-- Module 6 -->
       <div class="opleiding-card">
-        <div class="icon">💬</div>
-        <h3>Communicatie & Patiëntbegeleiding</h3>
-        <p>
-          Effectieve en empathische communicatie met patiënten, omgaan met
-          angstige patiënten en het begeleiden van kinderen.
-        </p>
-        <span class="duur-badge">⏱️ 1 dag</span>
+        <img src="icon-mond.png" alt="Mondmeester icoon" class="opleiding-icon-img">
+        <h3>Communicatie & Patiëntbegeleiding <span class="duur-inline">(1 dag)</span></h3>
+        <p>Verbeter je gesprekstechnieken en leer patiënten op hun gemak te stellen.</p>
       </div>
+
+    </div>
+  </div>
 </section>
-
 <!-- REGISTEREISEN -->
 <section id="eisen">
   <h2>📜 Eisen Register Mondzorgassistenten</h2>
