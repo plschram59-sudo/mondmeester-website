@@ -449,7 +449,7 @@
 
 <script>
   (function () {
-    emailjs.init("JOUW_PUBLIC_KEY"); // ← vervangen, zie Stap 4
+    emailjs.init("wMOa9lKJ9wX_82Usd"); // ← vervangen, zie Stap 4
   })();
 
   document.getElementById("inschrijfForm").addEventListener("submit", function (e) {
@@ -467,7 +467,7 @@
     errorMsg.style.display = "none";
 
     // E-mail 1: naar Mondmeester (plschram59@gmail.com)
-    emailjs.send("JOUW_SERVICE_ID", "TEMPLATE_ADMIN_ID", {
+    emailjs.send("service_9b48b1i", "TEMPLATE_n7xus6i", {
       voornaam: voornaam,
       achternaam: achternaam,
       email: email,
@@ -476,7 +476,7 @@
     })
     .then(function () {
       // E-mail 2: bevestiging naar de deelnemer
-      return emailjs.send("JOUW_SERVICE_ID", "TEMPLATE_CONFIRM_ID", {
+      return emailjs.send("service_9b48b1i", "TEMPLATE_ti2c9qu", {
         to_email: email,
         voornaam: voornaam,
         opleiding: opleiding
